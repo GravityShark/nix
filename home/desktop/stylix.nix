@@ -36,6 +36,7 @@
   config = lib.mkIf (config.desktop.stylix.enable) {
     # https://nix-community.github.io/stylix/configuration.html
     stylix.enable = true;
+    stylix.enableReleaseChecks = false;
 
     stylix.fonts = {
       sizes = {
