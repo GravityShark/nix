@@ -15,11 +15,6 @@
     # luciole = {
     #   url = "github:noctalia-dev/noctalia/luciole";
     # };
-    ## we are NOT waiting for this https://github.com/niri-wm/niri/issues/844
-    # niri-package = {
-    #   url = "github:urayde/niri";
-    #   inputs.nixpkgs.follows = "nixpkgs";
-    # };
     niri = {
       # this has tearing
       # url = "github.com:ItsLiyua/niri-flake"
@@ -27,6 +22,11 @@
       # Enable this if you want to use the niri package with tearing
       # inputs.niri-unstable.follows = "niri-package";
     };
+    ## we are NOT waiting for this https://github.com/niri-wm/niri/issues/844
+    # niri-package = {
+    #   url = "github:urayde/niri";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    # };
     noctalia = {
       url = "github:noctalia-dev/noctalia/cachix";
     };
