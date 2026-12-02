@@ -21,12 +21,11 @@
     #   inputs.nixpkgs.follows = "nixpkgs";
     # };
     niri = {
-      # Sodiboo is outdated
-      url = "github:epireyn/niri-flake";
       # this has tearing
-      # url = "https://github.com/ItsLiyua/niri-flake"
+      # url = "github.com:ItsLiyua/niri-flake"
+      url = "github:epireyn/niri-flake";
+      # Enable this if you want to use the niri package with tearing
       # inputs.niri-unstable.follows = "niri-package";
-      # inputs.nixpkgs.follows = "nixpkgs";
     };
     noctalia = {
       url = "github:noctalia-dev/noctalia/cachix";
