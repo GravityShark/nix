@@ -77,6 +77,10 @@
       ghostscript_headless # only use is making neovim image pdf thumbnails
       imagemagick # making neovim image thumbnails
       ripgrep # neovim
+      # https://github.com/sonv/latex-preview.nvim#performance
+      # dont forget to do `npm install -g @mathjax/src@4`
+      nodejs
+      librsvg
     ];
 
     home.file = {
@@ -93,13 +97,6 @@
       withPython3 = false;
       withRuby = false;
       extraPackages = with pkgs; [
-        # preview
-        nodejs
-        mathjax
-        mathjax-node-cli
-        librsvg
-        imagemagick
-
         tree-sitter
         clang
         # gnumake
