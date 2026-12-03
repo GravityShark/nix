@@ -1,6 +1,6 @@
 # man `configuration.nix(5)` or `nixos-help` or https://nixos.org/nixos/options.html).
 
-{ ... }:
+{ pkgs, ... }:
 
 {
   imports = [ ./hardware-configuration.nix ];
@@ -61,4 +61,15 @@
   # programs.kdeconnect.enable = true;
 
   programs.nix-ld.enable = true;
+  programs.wshowkeys = {
+    enable = true;
+    package = pkgs.wshowkeys.overrideAttrs {
+      src = pkgs.fetchFromGitHub {
+        owner = "DreamMaoMao";
+        repo = "wshowkeys";
+        rev = "35d70762ab9af4ea301853e79b3b925d5fe9e920"; # or latest commit
+        hash = "sha256-8upkB3179A8wP5Hph0EanE0VuIxe7VsmsqzcRaOq5y0=";
+      };
+    };
+  };
 }
