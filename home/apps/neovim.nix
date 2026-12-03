@@ -93,6 +93,13 @@
       withPython3 = false;
       withRuby = false;
       extraPackages = with pkgs; [
+        # preview
+        nodejs
+        mathjax
+        mathjax-node-cli
+        librsvg
+        imagemagick
+
         tree-sitter
         clang
         # gnumake
