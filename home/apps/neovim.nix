@@ -85,6 +85,7 @@
 
     home.file = {
       ".clang-format".source = ../../dump/.clang-format;
+      ".npmrc".source = ../../dump/.npmrc;
       ".gitconfig".source = ../../dump/.gitconfig;
       ".prettierrc".source = ../../dump/.prettierrc;
       ".ruff.toml".source = ../../dump/.ruff.toml;
