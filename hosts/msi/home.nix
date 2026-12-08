@@ -75,7 +75,7 @@
 
     ## Specific file type
     nautilus
-    # qbittorrent
+    qbittorrent
     swayimg
 
     ## Work
