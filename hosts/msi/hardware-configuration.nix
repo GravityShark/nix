@@ -30,7 +30,7 @@
     { device = "/dev/disk/by-uuid/80402d28-43e1-4d2c-b7e6-a9ed72ce5065";
       fsType = "xfs";
     };
-  fileSystems."/home/gravity/Backup/" =
+  fileSystems."/mnt/backup" =
     { device = "/dev/sda2";
       fsType = "ext4";
     };
