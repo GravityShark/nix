@@ -50,7 +50,7 @@
   programs = {
     mangohud.enable = false;
     mpv.enable = true;
-    vesktop.enable = false;
+    vesktop.enable = true;
   };
 
   ## Packages
@@ -105,7 +105,7 @@
     ## Gaming
     # (bottles.override { removeWarningPopup = true; })
     # dolphin-emu
-    # faugus-launcher
+    faugus-launcher
     # gamescope
     # osu-lazer-bin
     # rare
