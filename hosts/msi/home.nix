@@ -57,7 +57,7 @@
   home.packages = with pkgs; [
     ## Apps
     baobab
-    # chromium
+    chromium
     # easyeffects
     gnome-system-monitor
     koreader
@@ -83,7 +83,7 @@
     onlyoffice-desktopeditors
     # pdfarranger
     python314
-    # sublime4
+    sublime4
     # teams-for-linux
     # telegram-desktop
     zoom-us
