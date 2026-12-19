@@ -574,14 +574,14 @@
         "Mod+Ctrl+Home".action.move-column-to-first = [ ];
         "Mod+Ctrl+End".action.move-column-to-last = [ ];
 
-        "Mod+Shift+Left".action.focus-monitor-left = [ ];
-        "Mod+Shift+Down".action.focus-monitor-down = [ ];
-        "Mod+Shift+Up".action.focus-monitor-up = [ ];
-        "Mod+Shift+Right".action.focus-monitor-right = [ ];
-        "Mod+Shift+Ctrl+Left".action.move-column-to-monitor-left = [ ];
-        "Mod+Shift+Ctrl+Down".action.move-column-to-monitor-down = [ ];
-        "Mod+Shift+Ctrl+Up".action.move-column-to-monitor-up = [ ];
-        "Mod+Shift+Ctrl+Right".action.move-column-to-monitor-right = [ ];
+        "Mod+Alt+Left".action.focus-monitor-left = [ ];
+        "Mod+Alt+Down".action.focus-monitor-down = [ ];
+        "Mod+Alt+Up".action.focus-monitor-up = [ ];
+        "Mod+Alt+Right".action.focus-monitor-right = [ ];
+        "Mod+Alt+Ctrl+Left".action.move-column-to-monitor-left = [ ];
+        "Mod+Alt+Ctrl+Down".action.move-column-to-monitor-down = [ ];
+        "Mod+Alt+Ctrl+Up".action.move-column-to-monitor-up = [ ];
+        "Mod+Alt+Ctrl+Right".action.move-column-to-monitor-right = [ ];
 
         "Mod+Page_Down".action.focus-workspace-down = [ ];
         "Mod+Page_Up".action.focus-workspace-up = [ ];
@@ -624,8 +624,8 @@
         "Mod+Ctrl+9".action.move-column-to-workspace = [ 9 ];
         "Mod+Ctrl+0".action.move-column-to-workspace = [ 10 ];
 
-        "Mod+Alt+Left".action.consume-or-expel-window-left = [ ];
-        "Mod+Alt+Right".action.consume-or-expel-window-right = [ ];
+        "Mod+Shift+Left".action.consume-or-expel-window-left = [ ];
+        "Mod+Shift+Right".action.consume-or-expel-window-right = [ ];
         "Mod+Comma".action.consume-window-into-column = [ ];
         "Mod+Period".action.expel-window-from-column = [ ];
 
@@ -650,8 +650,8 @@
 
         "Print".action.screenshot = [ ];
         "Shift+Print".action.screenshot-screen = [ ];
-        "Ctrl+Print".action.spawn = [ "ocr" ];
-        "Alt+Print" = lib.mkIf config.desktop.noctalia.enable {
+        "Alt+Print".action.spawn = [ "ocr" ];
+        "Ctrl+Print" = lib.mkIf config.desktop.noctalia.enable {
           hotkey-overlay.title = "Night light toggle";
           repeat = false;
           action.spawn = [

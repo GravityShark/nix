@@ -72,4 +72,8 @@
       };
     };
   };
+
+  services.udev.extraRules = ''
+    SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", MODE="0666"
+  '';
 }
