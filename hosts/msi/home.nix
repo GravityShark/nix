@@ -83,10 +83,10 @@
     onlyoffice-desktopeditors
     # pdfarranger
     python314
-    sublime4
+    # sublime4
     # teams-for-linux
     # telegram-desktop
-    zoom-us
+    # zoom-us
 
     ## CLIs
     _7zz-rar
