@@ -92,7 +92,7 @@
     _7zz-rar
     # aria2
     # aria2p
-    audiosource
+    android-mic
     go-mtpfs
     # net-tools
     # ntfs3g
