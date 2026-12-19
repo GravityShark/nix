@@ -60,11 +60,16 @@
               num  (layer-toggle num)
               fun  (layer-toggle fun)
 
-              oss (one-shot 5000 lsft)
-              osrs (one-shot 5000 rsft)
-              osc (one-shot 5000 lctl)
-              osm (one-shot 5000 lmet)
-              osa (one-shot 5000 lalt)
+              oss lsft
+              osrs rsft
+              osc lctl
+              osm lmet
+              osa lalt
+              ;;oss (one-shot 5000 lsft)
+              ;;osrs (one-shot 5000 rsft)
+              ;;osc (one-shot 5000 lctl)
+              ;;osm (one-shot 5000 lmet)
+              ;;osa (one-shot 5000 lalt)
             )
 
             ;; (defchordsv2 

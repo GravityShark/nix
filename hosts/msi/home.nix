@@ -24,7 +24,7 @@
     ghostty.enable = true;
     minecraft.enable = true;
     neovim.enable = true;
-    obs.enable = false;
+    obs.enable = true;
     ocr.enable = true;
     rustfava.enable = true;
     syncthing.enable = true;
@@ -58,7 +58,6 @@
     ## Apps
     baobab
     chromium
-    # easyeffects
     gnome-system-monitor
     koreader
     # pear-desktop
@@ -69,6 +68,7 @@
 
     ## Media
     audacity
+    easyeffects
     # gnome-sound-recorder
     kdePackages.kdenlive # Video editor (I should enable gpu when using this)
     krita # Drawing
@@ -92,6 +92,7 @@
     _7zz-rar
     # aria2
     # aria2p
+    audiosource
     go-mtpfs
     # net-tools
     # ntfs3g

@@ -25,7 +25,7 @@
             profile.outputs = [
               {
                 criteria = "eDP-1";
-                status = "disable";
+                status = "enable";
               }
               {
                 criteria = "HDMI-A-2";
