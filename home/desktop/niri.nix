@@ -26,10 +26,12 @@
               {
                 criteria = "eDP-1";
                 status = "enable";
+                position = "-1920,0";
               }
               {
                 criteria = "HDMI-A-2";
                 mode = "--custom 1366x768@84.602Hz";
+                position = "0,0";
               }
             ];
           }
@@ -39,6 +41,7 @@
               {
                 criteria = "eDP-1";
                 status = "enable";
+                position = "0,0";
               }
             ];
           }
@@ -66,12 +69,7 @@
     programs.niri.settings = {
       outputs."eDP-1".enable = true;
       outputs."HDMI-A-2".enable = true;
-      # mode = {
-      #   width = 1366;
-      #   height = 768;
-      #   refresh = 84.602;
-      #   custom = true;
-      # };;
+      outputs."HDMI-A-2".focus-at-startup = true;
       layer-rules = [
         (lib.mkIf config.desktop.noctalia.enable {
           matches = [ { namespace = "^noctalia-backdrop"; } ];
@@ -122,11 +120,26 @@
       };
 
       workspaces = {
-        "1".name = "terminal";
-        "2".name = "browser";
-        "3".name = "notes";
-        "4".name = "music";
-        "5".name = "chats";
+        "1" = {
+          name = "terminal";
+          open-on-output = "HDMI-A-2";
+        };
+        "2" = {
+          name = "browser";
+          open-on-output = "HDMI-A-2";
+        };
+        "3" = {
+          name = "notes";
+          open-on-output = "HDMI-A-2";
+        };
+        "4" = {
+          name = "music";
+          open-on-output = "HDMI-A-2";
+        };
+        "5" = {
+          name = "chats";
+          open-on-output = "HDMI-A-2";
+        };
       };
       spawn-at-startup = [
         { argv = [ "niriusd" ]; }
