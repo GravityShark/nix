@@ -79,7 +79,6 @@
           matches = [ { namespace = "^notifications$"; } ];
           block-out-from = "screen-capture";
           # NOTE: upcoming kind="hide" you should add
-
         }
       ];
 
@@ -244,7 +243,7 @@
         {
           matches = [ { title = "^woomer$"; } ];
           open-floating = true;
-          block-out-from = null;
+          # block-out-from = null;
           # open-fullscreen = true;
         }
         (lib.mkIf config.desktop.noctalia.enable {
