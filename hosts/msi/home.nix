@@ -95,6 +95,7 @@
     _7zz-rar
     # aria2
     # aria2p
+    gnumake
     go-mtpfs
     # net-tools
     # ntfs3g
