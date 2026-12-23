@@ -50,7 +50,6 @@
   programs = {
     mangohud.enable = false;
     mpv.enable = true;
-    vesktop.enable = true;
   };
 
   ## Packages
@@ -58,6 +57,10 @@
     ## Apps
     baobab
     chromium
+    (discord-canary.override {
+      withOpenASAR = true;
+      withVencord = true;
+    })
     gnome-system-monitor
     koreader
     # pear-desktop

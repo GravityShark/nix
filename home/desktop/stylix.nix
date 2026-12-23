@@ -110,7 +110,7 @@
       mpv.enable = config.programs.mpv.enable;
       noctalia.enable = config.desktop.noctalia.enable;
       qt.enable = true;
-      vesktop.enable = config.programs.vesktop.enable;
+      # vesktop.enable = config.programs.vesktop.enable;
       zathura.enable = config.programs.zathura.enable;
       zen-browser = {
         enable = config.apps.zen-browser.enable;
