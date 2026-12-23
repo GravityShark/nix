@@ -15,6 +15,7 @@
       pkg:
       builtins.elem (lib.getName pkg) [
         "7zz"
+        "discord-canary"
         "discord-canary-unwrapped"
         "graalvm-oracle"
         "lunarclient"
