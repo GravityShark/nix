@@ -211,6 +211,7 @@
         }
         {
           matches = [
+            { app-id = "^discord$"; }
             { app-id = "^vesktop$"; }
             { app-id = "^caprine$"; }
           ];
@@ -369,8 +370,8 @@
             "nirius"
             "focus-or-spawn"
             "--app-id"
-            "vesktop"
-            "vesktop"
+            "discord"
+            "discordcanary"
           ];
         };
         "Mod+Ctrl+D" = {
@@ -380,8 +381,8 @@
             "nirius"
             "move-to-current-workspace-or-spawn"
             "--app-id"
-            "vesktop"
-            "vesktop"
+            "discord"
+            "discordcanary"
           ];
         };
         "Mod+M" = {
