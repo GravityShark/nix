@@ -121,7 +121,7 @@
     # wineWow64Packages.waylandFull
 
     dwarfs
-    bubblewrap
-    fuse-overlayfs
+    # bubblewrap
+    # fuse-overlayfs
   ];
 }
