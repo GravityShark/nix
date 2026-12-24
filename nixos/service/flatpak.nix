@@ -16,7 +16,10 @@
     ## Currently only Roblox works with flatpak
     services.flatpak = {
       enable = true;
-      packages = [ "org.vinegarhq.Sober" ];
+      packages = [
+        "org.vinegarhq.Sober"
+        "io.github.everestapi.Olympus"
+      ];
       update.onActivation = true;
     };
 
