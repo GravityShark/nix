@@ -61,6 +61,9 @@
   # programs.kdeconnect.enable = true;
 
   programs.nix-ld.enable = true;
+  programs.nix-ld.libraries = with pkgs; [
+    icu
+  ];
   programs.wshowkeys = {
     enable = true;
     package = pkgs.wshowkeys.overrideAttrs {
